@@ -1,6 +1,8 @@
-# Spoiler
+# Spoiler [![Actions Status](https://github.com/navikt/sp-spoiler/actions/workflows/main.yml/badge.svg)](https://github.com/navikt/sp-spoiler/actions)
 ## Beskrivelse
 Følger med på vedtaksperioder i Spleis som overlapper med perioder som er lagt inn i Infotrygd, og sier fra på Slack om dem.
+
+Imaget heter `sp-spoiler` som repoet, men Nais-applikasjonen heter av historiske grunner `spoiler` og ikke `sp-spoiler`.
 
 ## Hva appen gjør
 

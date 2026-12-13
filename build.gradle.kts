@@ -15,6 +15,6 @@ dependencies {
     implementation(libs.postgresql)
     implementation(libs.kotliquery)
 
-    testImplementation(testFixtures(libs.sykepengerLibs.postgres))
+    testImplementation(testFixtures(libs.sp.libs.postgres))
     testImplementation(libs.tbdLibs.rapidsAndRiversTest)
 }
